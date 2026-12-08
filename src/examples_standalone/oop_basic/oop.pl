@@ -10,13 +10,13 @@ use warnings;
 use Plane;
 use F16;
 
-my($plane) = new Plane("bla", 8);
+my($plane) = Plane->new("bla", 8);
 
 print $plane->fuel,"\n";
 $plane->fuel(25);
 print $plane->fuel,"\n";
 
-my($f16) = new F16("bla", 8, 100);
+my($f16) = F16->new("bla", 8, 100);
 
 print ref($plane), "\n";
 print $f16->missiles,"\n";

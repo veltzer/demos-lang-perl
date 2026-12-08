@@ -9,7 +9,7 @@ use warnings;
 
 use IO::Socket;
 
-my($sock) = new IO::Socket::INET(
+my($sock) = IO::Socket::INET->new(
 	PeerAddr => $ARGV[0],
 	PeerPort => 80,
 	Proto => 'tcp'
