@@ -11,7 +11,7 @@ This shows that sleep does not restart properly after a signal arrives.
 use strict;
 use warnings;
 
-$SIG{INT} = sub {
+local $SIG{INT} = sub {
 	my $num=shift;
 	print "num is [$num]\n";
 	print "\$! is [$!]\n";

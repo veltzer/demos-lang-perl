@@ -11,7 +11,7 @@ use warnings;
 
 # Print access permissions for a directory
 
-$ARGV[0] = "." unless (@ARGV); # Current directory is default
+push(@ARGV, ".") unless (@ARGV); # Current directory is default
 die("$ARGV[0] is not a directory\n") unless (-d $ARGV[0]);
 
 # Open a pipe for input

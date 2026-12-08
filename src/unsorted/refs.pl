@@ -9,10 +9,10 @@ An example of using references in perl.
 use strict;
 use warnings;
 
-my($a)=7;
-my($p)=\$a;
+my($x)=7;
+my($p)=\$x;
 print "p is $p\n";
 print "p is pointing to value $$p\n";
-$a=9;
+$x=9;
 print "p is $p\n";
 print "p is pointing to value $$p\n";

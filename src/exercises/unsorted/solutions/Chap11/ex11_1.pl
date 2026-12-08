@@ -11,7 +11,7 @@ use warnings;
 
 # List filename, UID, GID, and size for all files in a specified directory
 
-$ARGV[0] = "." if (@ARGV == 0);
+push(@ARGV, ".") if (@ARGV == 0);
 
 die("Can't open directory\n") unless opendir(my $fh, $ARGV[0]);
 

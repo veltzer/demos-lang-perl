@@ -15,7 +15,7 @@ use warnings;
 
 print "\$0 is $0\n";
 print "ARGV is @ARGV\n";
-@ARGV = ('a', 'b');
-$0 = 'foobar';
+local @ARGV = ('a', 'b');
+local $0 = 'foobar';
 print "\$0 is $0\n";
 print "ARGV is @ARGV\n";

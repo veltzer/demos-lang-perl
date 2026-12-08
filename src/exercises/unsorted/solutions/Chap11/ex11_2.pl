@@ -11,7 +11,7 @@ use warnings;
 
 # Print a subtree listing
 
-$ARGV[0] = "." unless (@ARGV > 0);
+push(@ARGV, ".") unless (@ARGV > 0);
 
 my($space) = "";
 my($depth) = 0;

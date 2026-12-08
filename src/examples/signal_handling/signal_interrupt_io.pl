@@ -17,7 +17,7 @@ http://docstore.mik.ua/orelly/perl/cookbook/ch16_16.htm
 use strict;
 use warnings;
 
-$SIG{INT} = sub {
+local $SIG{INT} = sub {
 	print "\$! is [$!]\n";
 	my $num=shift;
 	print "num is [$num]\n";

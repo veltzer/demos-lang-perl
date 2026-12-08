@@ -7,12 +7,12 @@ use warnings;
 
 =cut
 
-$a = 1;
-$b = 2;
+my $x = 1;
+my $y = 2;
 
-swap($a, $b);
+swap($x, $y);
 
-print "$a $b\n";
+print "$x $y\n";
 
 sub swap
 {

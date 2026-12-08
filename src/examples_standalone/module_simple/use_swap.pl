@@ -11,9 +11,9 @@ use warnings;
 
 use Data::Swap;
 
-my($a)=5;
-my($b)=6;
-($a,$b)=Swap::swap_numbers($a,$b);
+my($x)=5;
+my($y)=6;
+($x,$y)=Swap::swap_numbers($x,$y);
 
-print "a is $a\n";
-print "b is $b\n";
+print "x is $x\n";
+print "y is $y\n";

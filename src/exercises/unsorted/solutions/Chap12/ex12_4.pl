@@ -12,7 +12,7 @@ use warnings;
 # List the hidden files in a directory
 
 # Default to current directory
-$ARGV[0] = "." if (@ARGV == 0);
+push(@ARGV, ".") if (@ARGV == 0);
 
 # Open the directory
 die("Can't open directory $ARGV[0]\n") unless opendir(my $fh, $ARGV[0]);

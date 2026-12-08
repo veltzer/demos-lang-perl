@@ -11,7 +11,7 @@ use warnings;
 
 # Parent-child processes
 
-$SIG{"TERM"} = \&TERM_handler; # Register signal handler # Register signal handler
+local $SIG{"TERM"} = \&TERM_handler; # Register signal handler # Register signal handler
 if (my($pid) = fork()) {
 	# Parent process
 	sleep(3); # Sleep 3 seconds # Wait 3 seconds

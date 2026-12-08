@@ -7,11 +7,11 @@ use warnings;
 
 =cut
 
-my $a=1;
-my $b=2;
+my $x=1;
+my $y=2;
 
-print "a is $a, b is $b\n";
+print "x is $x, y is $y\n";
 
-($a, $b)=($b, $a);
+($x, $y)=($y, $x);
 
-print "a is $a, b is $b\n";
+print "x is $x, y is $y\n";

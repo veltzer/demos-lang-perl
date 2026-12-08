@@ -11,22 +11,22 @@ use strict;
 use warnings;
 
 sub swap_numbers {
-	my($a,$b)=@_;
-	return($b,$a);
+	my($x,$y)=@_;
+	return($y,$x);
 }
 
-my($a)=5;
-my($b)=6;
+my($x)=5;
+my($y)=6;
 
-print "a is $a\n";
-print "b is $b\n";
+print "x is $x\n";
+print "y is $y\n";
 
-($a,$b)=swap_numbers($a,$b);
+($x,$y)=swap_numbers($x,$y);
 
-print "a is $a\n";
-print "b is $b\n";
+print "x is $x\n";
+print "y is $y\n";
 
-($a, $b)=($b, $a);
+($x, $y)=($y, $x);
 
-print "a is $a\n";
-print "b is $b\n";
+print "x is $x\n";
+print "y is $y\n";

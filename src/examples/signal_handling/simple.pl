@@ -23,7 +23,7 @@ use warnings;
 
 my $over=0;
 
-$SIG{INT} = sub {
+local $SIG{INT} = sub {
 	my $num=shift;
 	print "num is [$num]\n";
 	#die "want to stop now...";

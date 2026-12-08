@@ -10,7 +10,7 @@ use warnings;
 my($childs);
 $childs = shift @ARGV || 
 	die "usage: ex8.pl <childs_count>";
-$|=1;
+local $|=1;
 
 my($i);
 my(@pids);
