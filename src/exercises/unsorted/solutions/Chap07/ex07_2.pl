@@ -16,9 +16,11 @@ die("$ARGV[0] is not a directory\n") unless (-d $ARGV[0]);
 
 # Open a pipe for input
 open(my $fh, "-|", "ls -a $ARGV[0]");
+my(@files) = <$fh>;
+close($fh);
 
 # Read the list of files and list permissions for the process owner
-while (my($file) = <$fh>) {
+foreach my $file (@files) {
 	chomp($file);
 	print("$file\t");
 	print("read") if ( -r "$ARGV[0]/$file");
@@ -26,4 +28,3 @@ while (my($file) = <$fh>) {
 	print(" execute") if ( -x "$ARGV[0]/$file");
 	print("\n");
 }
-close($fh);

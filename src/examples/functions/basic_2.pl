@@ -14,10 +14,10 @@ use strict;
 use warnings;
 
 sub add {
-	if(scalar(@_)!=2) {
+	my($a,$b)=@_;
+	if(@_!=2) {
 		die("No add for you!");
 	}
-	my($a,$b)=@_;
 	return $a+$b;
 }
 

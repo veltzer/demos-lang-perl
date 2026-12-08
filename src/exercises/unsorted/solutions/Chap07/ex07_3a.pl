@@ -14,6 +14,8 @@ use warnings;
 
 (@ARGV == 2) || die("Usage: $0 recno filename\n");
 
+my($record);
+
 # Open the file
 open(my $fh, "<", $ARGV[1]) || die ("Unable to open $ARGV[1]: ");
 
@@ -22,7 +24,6 @@ seek($fh, 10*($ARGV[0] - 1), 0) ||
 	die("Unable to seek to record $ARGV[0]\n");
 
 # Read the record
-my($record);
 read($fh, $record, 10);
 
 close($fh);

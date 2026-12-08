@@ -14,8 +14,9 @@ use strict;
 use warnings;
 
 sub sum {
+	my(@numbers)=@_;
 	my $sum=0;
-	foreach my $elem (@_) {
+	foreach my $elem (@numbers) {
 		$sum+=$elem;
 	}
 	return $sum;

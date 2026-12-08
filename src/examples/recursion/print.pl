@@ -13,10 +13,11 @@ use strict;
 use warnings;
 
 sub rev_print {
-	if(@_) {
-		my($last)=pop(@_);
+	my(@list)=@_;
+	if(@list) {
+		my($last)=pop(@list);
 		print $last."\n";
-		rev_print(@_);
+		rev_print(@list);
 	}
 }
 

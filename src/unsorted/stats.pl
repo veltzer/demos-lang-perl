@@ -10,10 +10,11 @@ use strict;
 use warnings;
 
 sub stats {
+	my(@numbers)=@_;
 	my($sum)=0;
-	my($smallest)=$_[0];
-	my($biggest)=$_[0];
-	foreach my $number (@_) {
+	my($smallest)=$numbers[0];
+	my($biggest)=$numbers[0];
+	foreach my $number (@numbers) {
 		$sum+=$number;
 		if($number<$smallest) {
 			$smallest=$number;
@@ -22,7 +23,7 @@ sub stats {
 			$biggest=$number;
 		}
 	}
-	return($biggest,$smallest,$sum/@_);
+	return($biggest,$smallest,$sum/@numbers);
 }
 
 my($biggest,$smallest,$average)=stats(5,6,7,8);

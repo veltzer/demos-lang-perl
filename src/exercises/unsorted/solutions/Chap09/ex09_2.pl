@@ -16,7 +16,7 @@ print("$ARGV[0]\n");
 &revstr($ARGV[0]);
 
 sub revstr {
-	my ($str) = ($_[0]);
+	my ($str) = @_;
 	if ($str eq "") {
 		print("\n");
 		return;

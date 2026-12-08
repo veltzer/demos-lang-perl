@@ -23,7 +23,9 @@ print("\t\n");
 
 foreach my $file (@ARGV) {
 	open ($fh, "<", $file) || die "cannot open input file ($conf): $!\n";
-	while (my($line) = <$fh>)
+	my(@lines) = <$fh>;
+	close($fh);
+	foreach my $line (@lines)
 	{
 #		print "READ $line";
 		foreach my $rule (@rules) {		
@@ -41,7 +43,6 @@ foreach my $file (@ARGV) {
 			}
 		}
 	}
-	close($fh);
 	print "$file\t";
 	foreach my $rule (@rules) {
 		print "$rule->[4]\t";

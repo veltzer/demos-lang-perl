@@ -10,9 +10,10 @@ use strict;
 use warnings;
 
 sub rev {
-	if(@_) {
-		my($last)=pop(@_);
-		return($last, rev(@_));
+	my(@list)=@_;
+	if(@list) {
+		my($last)=pop(@list);
+		return($last, rev(@list));
 	} else {
 		return();
 	}

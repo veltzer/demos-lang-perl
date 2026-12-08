@@ -8,12 +8,13 @@ use strict;
 use warnings;
 
 sub msum {
+	my($m1, $m2)=@_;
 	my $i;
 	my $j;
 	my @res;
-	for ($i=0; $i<$#{$_[0]}; ++$i) {
-		for ($j=0; $j<$#{$_[0][$i]}; ++$j) {
-			$res[$i][$j] = $_[0][$i][$j] + $_[1][$i][$j];
+	for ($i=0; $i<$#{$m1}; ++$i) {
+		for ($j=0; $j<$#{$m1->[$i]}; ++$j) {
+			$res[$i][$j] = $m1->[$i][$j] + $m2->[$i][$j];
 		}
 	}
 	return \@res;

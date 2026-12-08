@@ -20,9 +20,10 @@ print("@ARGV\n");
 print("max = $max\nmin = $min\nave = $ave\n");
 
 sub listproc {
+	my(@items)=@_;
 	my($mx, $mn, $av, $count);
-	$mx = $mn = $_[0];
-	foreach my $item (@_) {
+	$mx = $mn = $items[0];
+	foreach my $item (@items) {
 		if ($item > $mx) {
 			$mx = $item;
 		}

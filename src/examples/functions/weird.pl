@@ -16,7 +16,8 @@ sub add1 {
 	return $a+$b;
 }
 
-sub add2 {
+# teaching: one of the ways to read arguments that this file compares
+sub add2 {  ## no critic (Subroutines::RequireArgUnpacking)
 	my $a = shift @_;
 	my $b = shift @_;
 	return $a+$b;
@@ -34,11 +35,12 @@ sub add4($$) {  ## no critic (Subroutines::ProhibitSubroutinePrototypes)
 }
 
 sub mean {
+	my(@numbers)=@_;
 	my $sum=0;
-	foreach my $num (@_) {
+	foreach my $num (@numbers) {
 		$sum+=$num;
 	}
-	return $sum/scalar(@_);
+	return $sum/scalar(@numbers);
 }
 
 sub what_does_this_return {

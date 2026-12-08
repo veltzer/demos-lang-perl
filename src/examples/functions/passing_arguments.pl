@@ -17,7 +17,8 @@ sub add1 {
 }
 
 # very common in perl
-sub add2 {
+# teaching: one of the ways to read arguments that this file compares
+sub add2 {  ## no critic (Subroutines::RequireArgUnpacking)
 	my $a=shift @_;
 	my $b=shift @_;
 	return $a+$b;
@@ -31,7 +32,8 @@ sub add3 {
 }
 
 # the ugliest
-sub add4 {
+# teaching: one of the ways to read arguments that this file compares
+sub add4 {  ## no critic (Subroutines::RequireArgUnpacking)
 	my $a=$_[0];
 	my $b=$_[1];
 	return $a+$b;

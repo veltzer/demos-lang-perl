@@ -15,7 +15,7 @@ use strict;
 use warnings;
 
 sub show_yes_no_dialog {
-	my($question)=$_[0];
+	my($question)=@_;
 	my($stop)=0;
 	my($result);
 	while(!$stop) {

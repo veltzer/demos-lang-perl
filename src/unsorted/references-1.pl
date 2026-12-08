@@ -26,9 +26,10 @@ sub swap
 # The less-readable version
 sub swap2
 {
-	my @temp = @{ $_[0] };
-	@{ $_[0] } = @{ $_[1] };
-	@{ $_[1] } = @temp;
+	my($first, $second) = @_;
+	my @temp = @{ $first };
+	@{ $first } = @{ $second };
+	@{ $second } = @temp;
 }
 
 # both of these versions a bit slow since they create a temp array.
