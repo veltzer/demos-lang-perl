@@ -39,7 +39,6 @@ while(defined(my $line=readline(STDIN))) {
 	}
 	if($line eq '=') {
 		last;
-		next;
 	}
 	push(@array,$line);
 }
