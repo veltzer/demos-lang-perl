@@ -12,7 +12,7 @@ use warnings;
 my($line);
 while($line=<STDIN>) {
 	chomp($line);
-	my(@result)=map(substr($_,0,5),split(" ",$line));
+	my(@result)=map { substr($_,0,5) } split(" ",$line);
 	print "@result\n";
 	# another option
 	#print join(" ",map(substr($_,0,5),split(" ",$line)))."\n";

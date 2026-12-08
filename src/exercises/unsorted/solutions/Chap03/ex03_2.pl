@@ -1,3 +1,5 @@
+#!/usr/bin/perl
+
 # Exercise 3.2 - Greet a list of people
 
 =pod

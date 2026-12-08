@@ -13,5 +13,5 @@ use strict;
 use warnings;
 
 my(@l)=("mark", "yaron", "hila");
-my(@r)=map( uc($_), @l);
+my(@r)=map { uc($_) } @l;
 print "@r\n";

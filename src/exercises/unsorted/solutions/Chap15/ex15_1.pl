@@ -1,3 +1,5 @@
+#!/usr/bin/perl
+
 # Exercise 15.1
 
 =pod
@@ -11,19 +13,21 @@ use warnings;
 # one of which returns a string in upper case,
 # the other which returns a string in lower case.
 
-package ex15_1;
+package upper;
 
 sub printstr {
 	return sprintf("%s", "\U$_[0]\E");
 }
 
-package lower;
+# teaching: the exercise is to write subroutines in two packages of one file
+package lower;  ## no critic (Modules::ProhibitMultiplePackages)
 
 sub printstr {
 	return sprintf("%s", "\L$_[0]\E");
 }
 
-package main;
+# teaching: back to the main package, in the same file
+package main;  ## no critic (Modules::ProhibitMultiplePackages)
 my($str) = join(" ", @ARGV);
 
 print("$str\n");

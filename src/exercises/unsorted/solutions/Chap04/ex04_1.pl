@@ -1,3 +1,5 @@
+#!/usr/bin/perl
+
 # Exercise 4.1
 
 =pod

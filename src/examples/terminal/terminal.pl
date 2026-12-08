@@ -11,9 +11,9 @@ You may need to do 'stty sane' if this program terminates untimely.
 use strict;
 use warnings;
 
-select(STDIN);
-$|=1;
-select (STDOUT);
+use IO::Handle;
+
+STDIN->autoflush(1);
 
 system "stty -echo -icanon eol \001"; # char at a time, no echo
 

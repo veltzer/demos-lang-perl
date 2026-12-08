@@ -8,7 +8,7 @@ use strict;
 use warnings;
 
 # Short version
-print map("$_\n", grep($_ % 3 == 0, /\d+/g)) while (<>);
+print map { "$_\n" } grep { $_ % 3 == 0 } /\d+/g while (<>);
 
 exit;
 
