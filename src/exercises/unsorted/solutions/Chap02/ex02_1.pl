@@ -13,12 +13,12 @@ use warnings;
 
 # Get the temperature from the user
 print("Enter a positive integer: ");
-my($temp) = <STDIN>;
+my($temp) = <>;
 chomp($temp);
 
 # Get the conversion type from the user
 print("Convert to degrees F or C (F/C)? ");
-my($type) = <STDIN>;
+my($type) = <>;
 chomp($type);
 
 my($T);

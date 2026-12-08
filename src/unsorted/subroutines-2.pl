@@ -17,5 +17,5 @@ print "$x $y\n";
 # teaching: swapping through @_ changes the caller's variables, which is the lesson
 sub swap  ## no critic (Subroutines::RequireArgUnpacking)
 {
-	@_[0, 1] = @_[1, 0];
+	return @_[0, 1] = @_[1, 0];
 }

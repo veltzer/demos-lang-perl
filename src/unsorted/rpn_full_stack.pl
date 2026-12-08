@@ -12,7 +12,7 @@ use warnings;
 
 my(@numbers);
 my($line);
-while($line=<STDIN>) {
+while($line=<>) {
 	chomp($line);
 	if($line eq "+") {
 		my($result)=0;

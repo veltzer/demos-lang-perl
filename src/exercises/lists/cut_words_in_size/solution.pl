@@ -8,7 +8,7 @@ use strict;
 use warnings;
 
 my $line;
-while ($line = <STDIN>) {
+while ($line = <>) {
 	my @words = split(' ', $line);
 	foreach my $word (@words) {
 		$word = substr($word, 0, 5);

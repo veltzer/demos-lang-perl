@@ -30,5 +30,5 @@ sub printrow {
 	# 	.
 	# 
 	# $~ = ROWS;
-	write;
+	return write;
 }

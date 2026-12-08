@@ -13,7 +13,7 @@ sub swap {
 	my($pa,$pb)=@_;
 	my(@tmp)=@$pa;
 	@$pa=@$pb;
-	@$pb=@tmp;
+	return @$pb=@tmp;
 }
 
 my(@a)=(1,2,3);

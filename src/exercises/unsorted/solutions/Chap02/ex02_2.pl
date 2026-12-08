@@ -13,11 +13,11 @@ use warnings;
 
 # Get the first string
 print("Enter first string: ");
-my($string1) = <STDIN>;
+my($string1) = <>;
 
 # Get the second string
 print("Enter second string: ");
-my($string2) = <STDIN>;
+my($string2) = <>;
 
 # Test and print the strings in sorted order
 # Note: newline character left on the end of the strings

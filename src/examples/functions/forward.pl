@@ -13,11 +13,12 @@ sub two;
 
 sub one {
 	print "one\n";
-	two;
+	return two;
 }
 
 sub two {
 	print "two\n";
+	return;
 }
 
 one

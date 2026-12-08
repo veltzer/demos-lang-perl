@@ -7,7 +7,7 @@
 use strict;
 use warnings;
 
-while (my($line)=<STDIN>) {
+while (my($line)=<>) {
 	chomp($line);
 	print $line."\n";
 }

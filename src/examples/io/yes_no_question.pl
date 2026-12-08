@@ -22,7 +22,7 @@ sub show_yes_no_dialog {
 		print STDOUT $question;
 		flush STDOUT;
 		my($response);
-		$response=<STDIN>;
+		$response=<>;
 		chomp($response);
 		if($response ne 'y' and $response ne 'n') {
 			next;

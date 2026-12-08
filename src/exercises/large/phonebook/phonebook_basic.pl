@@ -16,7 +16,7 @@ sub read_phonebook {
 		my($name,$phone)=split ',';
 		$phonebook{$name}=$phone;
 	}
-	close($fh) || die("problem with close [$!]");
+	return close($fh) || die("problem with close [$!]");
 }
 
 sub print_phonebook {
@@ -27,6 +27,7 @@ sub print_phonebook {
 		print "name is $name\n";
 		print "phone is $phone\n";
 	}
+	return;
 }
 
 read_phonebook;

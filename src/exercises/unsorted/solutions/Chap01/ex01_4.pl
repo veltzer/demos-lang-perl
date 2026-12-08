@@ -11,8 +11,8 @@ use warnings;
 
 # Read from standard input and write to standard output
 
-my($line) = <STDIN>;
+my($line) = <>;
 while ($line ne "") {
 	print($line);
-	$line = <STDIN>;
+	$line = <>;
 }

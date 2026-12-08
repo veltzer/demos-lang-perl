@@ -25,5 +25,5 @@ sub swap {
 	my $temp;
 	$temp = ${$refx};
 	${$refx} = ${$refy};
-	${$refy} = $temp;
+	return ${$refy} = $temp;
 }

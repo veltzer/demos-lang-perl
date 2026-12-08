@@ -13,7 +13,7 @@ use warnings;
 
 # Get a number from the user
 print("Enter a positive integer (< 65536): ");
-my($num) = <STDIN>;
+my($num) = <>;
 chomp($num);
 
 # Create a mask

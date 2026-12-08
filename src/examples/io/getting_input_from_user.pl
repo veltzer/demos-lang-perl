@@ -17,6 +17,6 @@ use warnings;
 print STDOUT 'What is your name: ';
 flush STDOUT;
 my($name);
-$name=<STDIN>;
+$name=<>;
 chomp($name);
 print "Your name is [$name]\n";

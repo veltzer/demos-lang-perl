@@ -18,7 +18,7 @@ sub read_phonebook {
 		my($name,$phone)=split ',';
 		$phonebook{$name}=$phone;
 	}
-	close($fh) || die("problem with close [$!]");
+	return close($fh) || die("problem with close [$!]");
 }
 
 sub write_phonebook {
@@ -26,7 +26,7 @@ sub write_phonebook {
 	while(my($name,$phone)=each(%phonebook)) {
 		print $fh "$name,$phone\n";
 	}
-	close($fh) || die("problem with close [$!]");
+	return close($fh) || die("problem with close [$!]");
 }
 
 sub print_phonebook {
@@ -37,6 +37,7 @@ sub print_phonebook {
 		print "name is $name\n";
 		print "phone is $phone\n";
 	}
+	return;
 }
 
 sub print_menu_get_choice {
@@ -50,7 +51,7 @@ sub print_menu_get_choice {
 	print "5) Replace a phone for a name\n";
 	print "6) Exit\n";
 	print "\n";
-	my $input = <STDIN>;
+	my $input = <>;
 	$input= int $input;
 	return $input;
 }
@@ -59,7 +60,7 @@ sub get_nm {
 	my $nm=shift;
 	print "Give me a $nm: ";
 	flush STDOUT;
-	my $res=<STDIN>;
+	my $res=<>;
 	chomp $res;
 	return $res;
 }
@@ -78,7 +79,7 @@ sub do_add {
 	}
 	my $phone=get_nm "phone";
 	$phonebook{$name}=$phone;
-	write_phonebook;
+	return write_phonebook;
 }
 
 sub do_delete {
@@ -89,7 +90,7 @@ sub do_delete {
 		return;
 	}
 	delete $phonebook{$name};
-	write_phonebook;
+	return write_phonebook;
 }
 
 sub do_search {
@@ -102,6 +103,7 @@ sub do_search {
 			print "phone is $phone\n";
 		}
 	}
+	return;
 }
 
 sub do_replace {
@@ -113,11 +115,12 @@ sub do_replace {
 	}
 	my $phone=get_nm "phone";
 	$phonebook{$name}=$phone;
-	write_phonebook;
+	return write_phonebook;
 }
 
 sub do_exit {
 	print "doing exit\n";
+	return;
 }
 
 read_phonebook;

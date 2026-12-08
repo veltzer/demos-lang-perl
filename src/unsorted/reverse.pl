@@ -9,4 +9,4 @@ This script reverses the lines in the input file
 use strict;
 use warnings;
 
-print reverse(<STDIN>);
+print reverse(<>);

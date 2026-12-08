@@ -11,7 +11,7 @@ use warnings;
 
 # List words in alphabetical order
 
-my(@file) = <STDIN>;
+my(@file) = <>;
 chop(@file);
 
 my(@words) = sort(split(/ /, join(" ", @file)));

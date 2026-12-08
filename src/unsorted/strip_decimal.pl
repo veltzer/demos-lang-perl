@@ -8,7 +8,7 @@ use warnings;
 =cut
 
 my($str);
-chomp($str = <STDIN>);
+chomp($str = <>);
 
 while (chop($str) ne "." && $str ne "") {}
 

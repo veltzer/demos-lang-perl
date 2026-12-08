@@ -13,6 +13,7 @@ use Tk;
 
 sub buttonhandler {
 	print "Button clicked!\n";
+	return;
 }
 
 my $main = MainWindow->new();

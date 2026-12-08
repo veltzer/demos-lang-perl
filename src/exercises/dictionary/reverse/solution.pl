@@ -3,7 +3,7 @@
 use strict;
 use warnings;
 
-my @lines=<STDIN>;
+my @lines=<>;
 chomp(@lines);
 my %dict=@lines;
 
@@ -35,4 +35,5 @@ sub print_dict() {
 		print "key is $key\n";
 		print "value is $value\n";
 	}
+	return;
 }

@@ -25,6 +25,6 @@ local $SIG{INT} = sub {
 
 print "What is your name: ";
 flush STDOUT;
-my $name=<STDIN>;
+my $name=<>;
 chomp($name);
 print "name is [$name]\n";

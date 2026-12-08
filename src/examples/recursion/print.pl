@@ -17,8 +17,9 @@ sub rev_print {
 	if(@list) {
 		my($last)=pop(@list);
 		print $last."\n";
-		rev_print(@list);
+		return rev_print(@list);
 	}
+	return;
 }
 
 my(@array)=(1,2,3,4,5,6);

@@ -12,7 +12,7 @@ use warnings;
 # Print a string in both upper and lower case
 
 print("Enter a string: ");
-my($str) = <STDIN>;
+my($str) = <>;
 
 # Note: don't need to remove newline character
 

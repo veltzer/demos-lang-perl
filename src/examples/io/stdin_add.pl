@@ -9,8 +9,8 @@ This example shows how to input strings from STDIN.
 use strict;
 use warnings;
 
-my $a = <STDIN>;
-my $b = <STDIN>;
+my $a = <>;
+my $b = <>;
 
 chomp($a);
 chomp($b);

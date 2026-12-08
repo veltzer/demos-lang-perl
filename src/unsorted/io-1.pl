@@ -17,7 +17,7 @@ if (@ARGV > 0) {
 		close $fh;
 	}
 } else {
-	while (<STDIN>) {
+	while (<>) {
 		print length > 5 ? substr($_, 0, 5) . "\n" : $_;
 	}
 }

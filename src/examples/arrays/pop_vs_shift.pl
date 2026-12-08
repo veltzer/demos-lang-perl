@@ -29,6 +29,7 @@ sub push_pop {
 	for(my($i)=0;$i<$num;$i++) {
 		pop(@array);
 	}
+	return;
 }
 
 sub unshift_shift {
@@ -39,6 +40,7 @@ sub unshift_shift {
 	for(my($i)=0;$i<$num;$i++) {
 		shift(@array);
 	}
+	return;
 }
 
 Benchmark::timethese(10, {

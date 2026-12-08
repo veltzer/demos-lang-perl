@@ -10,7 +10,7 @@ use warnings;
 my(@counters, $i);
 $counters[$i++] = 0 while ($i < 10);
 
-while (my($line) = <STDIN>) {
+while (my($line) = <>) {
 	chomp $line;
 	foreach my $digit (split("", $line)) {
 		$counters[$digit]++;

@@ -39,5 +39,5 @@ sub listdir {
 	}
 	chdir(".."); # Move back up one level
 	--$depth;
-	closedir($handle) || die("Can't close $dir\n");
+	return closedir($handle) || die("Can't close $dir\n");
 }

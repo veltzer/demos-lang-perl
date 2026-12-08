@@ -10,7 +10,7 @@ them out to STDOUT using an array.
 use strict;
 use warnings;
 
-my(@list)=<STDIN>;
+my(@list)=<>;
 $list[@list]='';
 for(my($i)=0;$i<@list-1;$i+=2) {
 	print $list[$i+1].$list[$i];

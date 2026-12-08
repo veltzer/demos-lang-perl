@@ -12,7 +12,7 @@ for(my($i)=0;$i<256;$i++) {
 	$counters[$i]=0;
 }
 my($line);
-while($line=<STDIN>) {
+while($line=<>) {
 	chomp($line);
 	for(my($j)=0;$j<length($line);$j++) {
 		$counters[ord(substr($line,$j,1))]++;

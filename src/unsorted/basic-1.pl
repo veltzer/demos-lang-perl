@@ -11,16 +11,16 @@ my($login);
 do
 {
 	print "Enter login> ";
-	$login = <STDIN>;
+	$login = <>;
 	chomp $login;
 } while ($login eq "");
 
 print "Enter full name> ";
-my($name) = <STDIN>;
+my($name) = <>;
 chomp $name;
 
 print "Enter password> ";
-my($password) = <STDIN>;
+my($password) = <>;
 chomp $password;
 
 print "Login: [$login]\n";

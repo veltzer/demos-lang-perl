@@ -12,7 +12,7 @@ use warnings;
 # Count the number of times each word occurs in a file
 
 # Read the text
-my(@input) = <STDIN>;
+my(@input) = <>;
 chomp(@input);
 
 # Create a list of words

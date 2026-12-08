@@ -13,7 +13,7 @@ use warnings;
 
 # Ask the user for a number
 print("How many numbers of the Fibonacci series? ");
-my($num) = <STDIN>;
+my($num) = <>;
 chop($num);
 
 die("Must be a positive integer\n") unless ($num > 0);

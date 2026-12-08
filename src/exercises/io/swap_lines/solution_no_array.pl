@@ -13,9 +13,9 @@ use warnings;
 
 my($line,$other_line);
 while(!eof(STDIN)) {
-	$line=<STDIN>;
+	$line=<>;
 	if(!eof(STDIN)) {
-		$other_line=<STDIN>;
+		$other_line=<>;
 		print $other_line;
 	}
 	print $line;

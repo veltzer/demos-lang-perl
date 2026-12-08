@@ -8,7 +8,7 @@ use strict;
 use warnings;
 
 my(%passwd);
-while (my($line) = <STDIN>) {
+while (my($line) = <>) {
 	chomp;
 	my($login, $name) = (split(":", $line))[0, 4];
 	$passwd{$login} = $name;

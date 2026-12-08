@@ -12,7 +12,7 @@ use warnings;
 
 my($line);
 my(%hash);
-while($line=<STDIN>) {
+while($line=<>) {
 	chomp($line);
 	$line=lc($line);
 	my(@array)=split(" ",$line);

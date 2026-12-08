@@ -8,7 +8,7 @@ use warnings;
 =cut
 
 my(@stack);
-while (my($line) = <STDIN>) {
+while (my($line) = <>) {
 	chomp $line;
 	if ($line eq "+") {
 		push(@stack, pop(@stack) + pop(@stack));

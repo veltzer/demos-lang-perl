@@ -12,7 +12,7 @@ use warnings;
 # Phone directory
 
 # Load the directory from standard input
-my(@input) = <STDIN>;
+my(@input) = <>;
 chomp(@input);
 
 # Create the directory as a hash

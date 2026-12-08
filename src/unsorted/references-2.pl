@@ -33,4 +33,5 @@ sub print_mat
 	for (my $i = 0; $i < @$mat; $i++) {
 		print join(" ", @{ $mat->[$i] }), "\n";
 	}
+	return;
 }

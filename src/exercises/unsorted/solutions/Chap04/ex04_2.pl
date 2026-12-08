@@ -12,7 +12,7 @@ use warnings;
 # Convert an octal number to a decimal number
 
 print("Enter a number in octal notation: ");
-my($num) = <STDIN>;
+my($num) = <>;
 chomp($num);
 
 # Check to make sure it is an octal number

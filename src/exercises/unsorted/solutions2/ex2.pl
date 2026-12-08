@@ -13,7 +13,7 @@ sub bylastname {
 	my($ret);
 	$ret = $last1 cmp $last2;
 	$ret = $first1 cmp $first2 if ($ret == 0);
-	$ret;
+	return $ret;
 }
 
 my(@names);

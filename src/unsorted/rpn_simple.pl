@@ -11,7 +11,7 @@ use warnings;
 
 my($one,$two);
 my($line);
-while($line=<STDIN>) {
+while($line=<>) {
 	chomp($line);
 	if($line eq "+") {
 		$one=$one+$two;

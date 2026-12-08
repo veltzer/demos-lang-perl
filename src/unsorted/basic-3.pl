@@ -8,7 +8,7 @@ use warnings;
 =cut
 
 my($data);
-while (my($line) = <STDIN>) {
+while (my($line) = <>) {
 	chomp $line;
 	$data .= $line;
 }

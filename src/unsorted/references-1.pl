@@ -20,7 +20,7 @@ sub swap
 	my ($p1, $p2) = @_;
 	my @temp = @$p1;
 	@$p1 = @$p2;
-	@$p2 = @temp;
+	return @$p2 = @temp;
 }
 
 # The less-readable version
@@ -29,7 +29,7 @@ sub swap2
 	my($first, $second) = @_;
 	my @temp = @{ $first };
 	@{ $first } = @{ $second };
-	@{ $second } = @temp;
+	return @{ $second } = @temp;
 }
 
 # both of these versions a bit slow since they create a temp array.

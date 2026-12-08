@@ -11,7 +11,7 @@ use strict;
 use warnings;
 
 my($one,$two);
-while(my $line=<STDIN>) {
+while(my $line=<>) {
 	chomp($line);
 	if($line eq "+" || $line eq "-" || $line eq "*" || $line eq "/") {
 		# teaching: the calculator applies the operator by evaluating a string

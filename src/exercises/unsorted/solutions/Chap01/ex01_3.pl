@@ -11,22 +11,22 @@ use warnings;
 
 # Read address label information from a file
 
-my($last) = <STDIN>;
+my($last) = <>;
 chomp($last);
 
-my($first) = <STDIN>;
+my($first) = <>;
 chomp($first);
 
-my($addr) = <STDIN>;
+my($addr) = <>;
 chomp($addr);
 
-my($city) = <STDIN>;
+my($city) = <>;
 chomp($city);
 
-my($state) = <STDIN>;
+my($state) = <>;
 chomp($state);
 
-my($zip) = <STDIN>;
+my($zip) = <>;
 chomp($zip);
 
 print("$first $last\n");

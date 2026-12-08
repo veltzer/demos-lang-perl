@@ -11,7 +11,7 @@ use warnings;
 
 my @counters;
 my $line;
-while ($line = <STDIN>) {
+while ($line = <>) {
 	chomp $line;
 	foreach my $digit (split('', $line)) {
 		$counters[$digit]++;

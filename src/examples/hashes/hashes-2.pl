@@ -8,7 +8,7 @@ use strict;
 use warnings;
 
 my(%words);
-while (my($line) = <STDIN>) {
+while (my($line) = <>) {
 	chomp $line;
 	foreach my $word (split(" ", $line)) {
 		$words{$word}++;

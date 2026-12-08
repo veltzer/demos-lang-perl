@@ -8,7 +8,7 @@ use strict;
 use warnings;
 
 my $line;
-while ($line = <STDIN>) {
+while ($line = <>) {
 	chomp $line;
 	my @data = split(':', $line);
 	$data[1] = '';

@@ -15,7 +15,7 @@ my($login,$name,$password);
 
 do {
 	print "Please enter your login : ";
-	$login=<STDIN>;
+	$login=<>;
 	chomp($login);
 	if($login eq "") {
 		print "Error - you must enter a login\n";
@@ -23,10 +23,10 @@ do {
 }
 while($login eq "");
 print "Please enter your name : ";
-$name=<STDIN>;
+$name=<>;
 chomp($name);
 print "Please enter your password : ";
-$password=<STDIN>;
+$password=<>;
 chomp($password);
 
 print "The login is $login\n";

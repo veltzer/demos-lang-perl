@@ -8,7 +8,7 @@ use warnings;
 =cut
 
 print "Enter number of elements: ";
-chomp(my($num_els) = <STDIN>);
+chomp(my($num_els) = <>);
 
 my($answer, $sum);
 my($num1) = 1;

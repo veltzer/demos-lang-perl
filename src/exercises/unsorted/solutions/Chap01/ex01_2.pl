@@ -12,7 +12,7 @@ use warnings;
 # Prompt for information, then print mailing label
 
 print("Name: ");
-my($name) = <STDIN>;
+my($name) = <>;
 chomp($name);
 
 if ($name eq "") {
@@ -20,7 +20,7 @@ if ($name eq "") {
 }
 
 print("Address: ");
-my($addr) = <STDIN>;
+my($addr) = <>;
 chomp($addr);
 
 if ($addr eq "") {
@@ -28,7 +28,7 @@ if ($addr eq "") {
 }
 
 print("City, State and Zip Code: ");
-my($CSZ) = <STDIN>;
+my($CSZ) = <>;
 chomp($CSZ);
 
 if ($CSZ eq "") {

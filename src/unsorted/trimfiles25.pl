@@ -29,7 +29,7 @@ if(@ARGV>0) {
 		close($fh) || die("duh!?!");
 	}
 } else {
-	while(my $line=<STDIN>) {
+	while(my $line=<>) {
 		chomp($line);
 		print substr($line,0,5)."\n";
 	}

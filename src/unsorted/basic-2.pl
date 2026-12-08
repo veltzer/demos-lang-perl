@@ -7,7 +7,7 @@ use warnings;
 
 =cut
 
-my($line) = <STDIN>;
+my($line) = <>;
 chomp $line;
 
 for (my($i) = length($line) - 1; $i >= 0; $i--) {
@@ -16,5 +16,5 @@ for (my($i) = length($line) - 1; $i >= 0; $i--) {
 print "\n";
 
 # Later we can do:
-chomp($line = <STDIN>);
+chomp($line = <>);
 print join("", reverse split("", $line)), "\n"

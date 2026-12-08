@@ -10,7 +10,7 @@ use strict;
 use warnings;
 
 my($line);
-while($line=<STDIN>) {
+while($line=<>) {
 	chomp($line);
 	my(@fields)=split(":",$line);
 	$fields[1]="";

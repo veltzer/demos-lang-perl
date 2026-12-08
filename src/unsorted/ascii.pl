@@ -17,19 +17,19 @@ do {
 	print "3) see the ASCII table\n";
 	print "4) exit\n";
 	print "Enter your selection > ";
-	$line=<STDIN>;
+	$line=<>;
 	chomp($line);
 	if($line eq "1") {
 		my($number);
 		print "Please enter a number : ";
-		$number=<STDIN>;
+		$number=<>;
 		chomp($number);
 		print "The character of $number is ".chr($number)."\n";
 	}
 	if($line eq "2") {
 		my($string);
 		print "Please enter a string : ";
-		$string=<STDIN>;
+		$string=<>;
 		chomp($string);
 		my($i);
 		for($i=0;$i<length($string);$i++) {

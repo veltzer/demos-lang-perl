@@ -10,7 +10,7 @@ use strict;
 use warnings;
 
 my($line);
-while($line=<STDIN>) {
+while($line=<>) {
 	chomp($line);
 	my(@result)=map { substr($_,0,5) } split(" ",$line);
 	print "@result\n";

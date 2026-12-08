@@ -16,7 +16,7 @@ print(" 3 - Spanish\n");
 print(" 4 - French\n\n");
 print("Your choice (1-4)? ");
 
-my($choice) = <STDIN>;
+my($choice) = <>;
 chop($choice);
 
 if ($choice == 1) {print("\nHello\n");}

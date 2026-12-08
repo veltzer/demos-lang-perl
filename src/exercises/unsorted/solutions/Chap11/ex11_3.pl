@@ -38,4 +38,5 @@ sub removedir {
 	--$depth;
 	closedir($handle) || die("Can't close $dir\n");
 	rmdir($dir) || warn("Can't remove $dir\n");
+	return;
 }

@@ -7,7 +7,7 @@ use warnings;
 
 =cut
 
-my @numbers=<STDIN>;
+my @numbers=<>;
 
 my $sigma_x=0.0;
 my $sigma_x2=0.0;

@@ -31,7 +31,7 @@ sub mult2x2 {
 	$z->[1][1] = $x->[1][0] * $y->[0][1] + $x->[1][1] * $y->[1][1];
 
 	print("\nArray 1 times Array 2\n");
-	&print2x2($z);
+	return &print2x2($z);
 }
 
 sub print2x2 {
@@ -42,4 +42,5 @@ sub print2x2 {
 		}
 		print("\n");
 	}
+	return;
 }

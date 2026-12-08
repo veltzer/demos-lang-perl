@@ -12,7 +12,7 @@ use warnings;
 
 my($line);
 my(%hash);
-while($line=<STDIN>) {
+while($line=<>) {
 	chomp($line);
 	my(@fields)=split(":",$line);
 	my($user)=$fields[0];

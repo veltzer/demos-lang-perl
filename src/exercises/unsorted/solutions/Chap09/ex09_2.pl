@@ -22,6 +22,6 @@ sub revstr {
 		return;
 	} else {
 		print(chop($str));
-		&revstr($str);
+		return &revstr($str);
 	}
 }

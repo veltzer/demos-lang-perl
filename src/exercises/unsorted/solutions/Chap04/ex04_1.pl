@@ -13,7 +13,7 @@ use warnings;
 
 # Get floating point value from user
 print("Enter a floating point number with decimal: ");
-my($num) = <STDIN>;
+my($num) = <>;
 chomp($num);
 
 while ($num ne "") {

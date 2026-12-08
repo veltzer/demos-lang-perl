@@ -8,7 +8,7 @@ use warnings;
 =cut
 
 my(%people);
-while (<STDIN>) {
+while (<>) {
 	chomp;
 	my($name, $phone) = split(",");
 	$people{$name} = $phone;

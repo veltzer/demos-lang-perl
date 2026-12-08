@@ -12,7 +12,7 @@ use warnings;
 # Count the number of digits in a test file
 
 # Read the input
-my(@file) = <STDIN>;
+my(@file) = <>;
 chomp(@file);
 
 # Create list from file

@@ -11,7 +11,7 @@ in perl to append junk to your perl file...
 =cut
 
 print 'what is your name: ';
-my $name=<STDIN>;
+my $name=<>;
 chop($name);
 print "this is ${name}s website!\n";
 

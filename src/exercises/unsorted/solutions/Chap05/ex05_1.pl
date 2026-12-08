@@ -11,25 +11,28 @@ use warnings;
 
 # Print out a file in upper or lower case
 
-# Get the input
-my(@file) = <STDIN>;
+# Take the option off the command line, so that <> reads only files
+my($option) = @ARGV && $ARGV[0] =~ /^-/ ? shift(@ARGV) : undef;
+
+# Get the input, from the files named or from standard input
+my(@file) = <>;
 
 # Check for options
-if (@ARGV == 0) {
+if (!defined($option)) {
 	print(@file);
 }
-elsif ($ARGV[0] eq "-l") {
+elsif ($option eq "-l") {
 	print("found -l\n");
 	foreach my $line (@file) {
 		print("\L$line\E");
 	}
 }
-elsif ($ARGV[0] eq "-u") {
+elsif ($option eq "-u") {
 	print("found -u\n");
 	foreach my $line (@file) {
 		print("\U$line\E");
 	}
 }
 else {
-	die("Unknown option: $ARGV[0]\n");
+	die("Unknown option: $option\n");
 }

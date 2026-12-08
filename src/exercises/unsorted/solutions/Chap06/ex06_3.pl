@@ -12,7 +12,7 @@ use warnings;
 # Add and average employee hours
 
 # Read input
-my(@input) = <STDIN>;
+my(@input) = <>;
 chomp(@input);
 
 # Process the list

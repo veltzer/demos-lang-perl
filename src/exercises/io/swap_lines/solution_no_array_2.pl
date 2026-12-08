@@ -12,10 +12,10 @@ use strict;
 use warnings;
 
 my($line,$other_line);
-while($line=<STDIN>) {
-	$line=<STDIN>;
+while($line=<>) {
+	$line=<>;
 	if(!eof(STDIN)) {
-		$other_line=<STDIN>;
+		$other_line=<>;
 		print $other_line;
 	}
 	print $line;
