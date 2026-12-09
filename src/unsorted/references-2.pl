@@ -16,15 +16,15 @@ print_mat($mat3);
 
 sub add_mat
 {
-	my ($mat1, $mat2) = @_;
-	my $mat3;
+	my ($first_mat, $second_mat) = @_;
+	my $sum;
 	
-	for (my $i = 0; $i < @$mat1; $i++) {
-		for (my $j = 0; $j < @{ $mat1->[$i] }; $j++) {
-			$mat3->[$i][$j] = $mat1->[$i][$j] + $mat2->[$i][$j];
+	for (my $i = 0; $i < @$first_mat; $i++) {
+		for (my $j = 0; $j < @{ $first_mat->[$i] }; $j++) {
+			$sum->[$i][$j] = $first_mat->[$i][$j] + $second_mat->[$i][$j];
 		}
 	}
-	return $mat3
+	return $sum
 }
 
 sub print_mat

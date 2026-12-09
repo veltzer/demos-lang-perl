@@ -19,8 +19,6 @@ print("Your choice (1-4)? ");
 my($choice) = <>;
 chop($choice);
 
-if ($choice == 1) {print("\nHello\n");}
-elsif ($choice == 2) {print("\nG'day\n");}
-elsif ($choice == 3) {print("\nBuenos dias\n");}
-elsif ($choice == 4) {print("\nBonjour\n");}
-else {die("\nIllegal choice: $choice\n")}
+my(%greeting) = (1 => "Hello", 2 => "G'day", 3 => "Buenos dias", 4 => "Bonjour");
+die("\nIllegal choice: $choice\n") unless (exists($greeting{$choice + 0}));
+print("\n$greeting{$choice + 0}\n");

@@ -7,8 +7,8 @@ use warnings;
 
 =cut
 
-my(@counters, $i);
-$counters[$i++] = 0 while ($i < 10);
+my(@counters, $index);
+$counters[$index++] = 0 while ($index < 10);
 
 while (my($line) = <>) {
 	chomp $line;

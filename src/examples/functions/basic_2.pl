@@ -12,11 +12,12 @@ All arguments are collected into '@_'.
 
 use strict;
 use warnings;
+use Carp qw(croak);
 
 sub add {
 	my($a,$b)=@_;
 	if(@_!=2) {
-		die("No add for you!");
+		croak("No add for you!");
 	}
 	return $a+$b;
 }

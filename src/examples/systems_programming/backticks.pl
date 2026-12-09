@@ -17,15 +17,15 @@ my with parenthesis then you will *only get the first line* of the output...
 use strict;
 use warnings;
 
-my(@output1)=`ls`;
+my(@output1)=`ls`;  ## no critic (InputOutput::ProhibitBacktickOperators) -- this file demonstrates backticks
 print @output1;
 
 print "==========================\n";
 
-my $output2=`ls`;
+my $output2=`ls`;  ## no critic (InputOutput::ProhibitBacktickOperators) -- this file demonstrates backticks
 print $output2;
 
 print "==========================\n";
 
-my($output3)=`ls`;
+my($output3)=`ls`;  ## no critic (InputOutput::ProhibitBacktickOperators) -- this file demonstrates backticks
 print $output3;

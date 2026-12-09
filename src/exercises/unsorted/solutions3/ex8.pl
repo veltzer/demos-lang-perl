@@ -6,9 +6,10 @@
 
 use strict;
 use warnings;
+use Carp qw(croak);
 
 my(%hash);
-open my $fh,"<", "/etc/passwd";
+open(my $fh, "<", "/etc/passwd") || croak("unable to open /etc/passwd: $!");
 while (<$fh>) {
 	chop;
 	my(@vals) = split(":");

@@ -12,5 +12,6 @@ use warnings;
 
 while (<>) {
 	# teaching: evaluating each input line is the whole of this toy shell
-	print eval."\n";  ## no critic (BuiltinFunctions::ProhibitStringyEval)
+	my $result = eval;  ## no critic (BuiltinFunctions::ProhibitStringyEval)
+	print $result."\n";
 }

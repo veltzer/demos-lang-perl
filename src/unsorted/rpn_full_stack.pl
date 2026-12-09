@@ -11,36 +11,41 @@ use strict;
 use warnings;
 
 my(@numbers);
-my($line);
-while($line=<>) {
-	chomp($line);
-	if($line eq "+") {
+my(%operation) = (
+	"+" => sub {
 		my($result)=0;
 		for(my($i)=0;$i<@numbers;$i++) {
 			$result+=$numbers[$i];
 		}
-		@numbers=($result);
-	}
-	elsif($line eq "-") {
+		return $result;
+	},
+	"-" => sub {
 		my($result)=$numbers[0];
 		for(my($i)=1;$i<@numbers;$i++) {
 			$result-=$numbers[$i];
 		}
-		@numbers=($result);
-	}
-	elsif($line eq "*") {
+		return $result;
+	},
+	"*" => sub {
 		my($result)=1;
 		for(my($i)=0;$i<@numbers;$i++) {
 			$result*=$numbers[$i];
 		}
-		@numbers=($result);
-	}
-	elsif($line eq "/") {
+		return $result;
+	},
+	"/" => sub {
 		my($result)=$numbers[0];
 		for(my($i)=1;$i<@numbers;$i++) {
 			$result/=$numbers[$i];
 		}
-		@numbers=($result);
+		return $result;
+	},
+);
+my($line);
+while($line=<>) {
+	chomp($line);
+	if(exists($operation{$line})) {
+		@numbers=($operation{$line}->());
 	}
 	else {
 		push(@numbers,$line);

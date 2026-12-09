@@ -15,8 +15,8 @@ use warnings;
 sub rev_print {
 	my(@list)=@_;
 	if(@list) {
-		my($last)=pop(@list);
-		print $last."\n";
+		my($final)=pop(@list);
+		print $final."\n";
 		return rev_print(@list);
 	}
 	return;

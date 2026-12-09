@@ -8,10 +8,11 @@ A simple demo of the perl 'readdir' function.
 
 use strict;
 use warnings;
+use Carp qw(croak);
 
 my($dir)=".";
-opendir(my $fd, $dir) || die("error in opendir [$!]");
+opendir(my $fd, $dir) || croak("error in opendir [$!]");
 while(my $file=readdir($fd)) {
 	print $file."\n";
 }
-closedir($fd) || die("error in closedir [$!]");
+closedir($fd) || croak("error in closedir [$!]");

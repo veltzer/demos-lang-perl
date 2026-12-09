@@ -12,8 +12,8 @@ use warnings;
 sub rev {
 	my(@list)=@_;
 	if(@list) {
-		my($last)=pop(@list);
-		return($last, rev(@list));
+		my($final)=pop(@list);
+		return($final, rev(@list));
 	} else {
 		return();
 	}

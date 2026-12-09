@@ -6,27 +6,28 @@
 
 use strict;
 use warnings;
+use Carp qw(croak);
 
 # this will store the phonebook
 # ugly global variables, I know...
 my %phonebook;
 
 sub read_phonebook {
-	open(my $fh,"<","phonebook.txt") || die("problem with open [$!]");
+	open(my $fh,"<","phonebook.txt") || croak("problem with open [$!]");
 	while(<$fh>) {
 		chomp;
 		my($name,$phone)=split ',';
 		$phonebook{$name}=$phone;
 	}
-	return close($fh) || die("problem with close [$!]");
+	return close($fh) || croak("problem with close [$!]");
 }
 
 sub write_phonebook {
-	open(my $fh,">","phonebook.txt") || die("problem with open [$!]");
+	open(my $fh,">","phonebook.txt") || croak("problem with open [$!]");
 	while(my($name,$phone)=each(%phonebook)) {
 		print $fh "$name,$phone\n";
 	}
-	return close($fh) || die("problem with close [$!]");
+	return close($fh) || croak("problem with close [$!]");
 }
 
 sub print_phonebook {
@@ -123,27 +124,20 @@ sub do_exit {
 	return;
 }
 
+my %action = (
+	1 => \&print_phonebook,
+	2 => \&do_search,
+	3 => \&do_delete,
+	4 => \&do_add,
+	5 => \&do_replace,
+	6 => \&do_exit,
+);
 read_phonebook;
 my $input;
 do {
 	$input=print_menu_get_choice;
-	if ($input == 1) {
-		print_phonebook;
-	}
-	elsif ($input == 2) {
-		do_search;
-	}
-	elsif ($input == 3) {
-		do_delete;
-	}
-	elsif ($input == 4) {
-		do_add;
-	}
-	elsif ($input == 5) {
-		do_replace;
-	}
-	elsif ($input == 6) {
-		do_exit;
+	if (exists($action{$input})) {
+		$action{$input}->();
 	}
 	else {
 		print "I don't know what your input means [$input]\n";

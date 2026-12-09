@@ -17,16 +17,17 @@ the two pipes involved on our own.
 
 use strict;
 use warnings;
+use Carp qw(croak);
 
-open(my $fh, "|", "ls") || die("unable to open [$!]");
+open(my $fh, "|", "ls") || croak("unable to open [$!]");
 while(my $line=<$fh>) {
 	chomp($line);
 	print "got [$line]\n";
 }
-close($fh) || die("unable to close [$!]");
+close($fh) || croak("unable to close [$!]");
 
 print "============================\n";
-open($fh, "|", "bc") || die("unable to open [$!]");
+open($fh, "|", "bc") || croak("unable to open [$!]");
 print $fh "2+2\n";
 print $fh "3+3\n";
-close($fh) || die("unable to close [$!]");
+close($fh) || croak("unable to close [$!]");

@@ -10,7 +10,7 @@ use strict;
 use warnings;
 
 my(@l)=('gabriel','mark','yaron','gilad','hila','yossi','raffi');
-my(@r)=sort {
+sub g_last {
 	if(substr($a,0,1) eq 'g') {
 		return 1;
 	}
@@ -18,5 +18,6 @@ my(@r)=sort {
 		return -1;
 	}
 	return $a cmp $b;
-} @l;
+}
+my(@r)=sort g_last @l;
 print "@r\n";

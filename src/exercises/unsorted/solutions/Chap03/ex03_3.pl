@@ -16,7 +16,7 @@ print("How many numbers of the Fibonacci series? ");
 my($num) = <>;
 chop($num);
 
-die("Must be a positive integer\n") unless ($num > 0);
+die("Must be a positive integer\n") if ($num <= 0);
 
 if ($num == 1) {
 	print("1\n");

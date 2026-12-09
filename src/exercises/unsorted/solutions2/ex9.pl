@@ -6,10 +6,11 @@
 
 use strict;
 use warnings;
+use Carp qw(croak);
 
 my($childs);
 $childs = shift @ARGV || 
-	die "usage: ex8.pl <childs_count>";
+	croak "usage: ex8.pl <childs_count>";
 local $|=1;
 
 my($i);

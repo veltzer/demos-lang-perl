@@ -2,9 +2,10 @@
 
 use strict;
 use warnings;
+use Carp qw(croak);
 
 =pod
 
 =cut
 
-die "Help! Im dying!";
+croak "Help! Im dying!";

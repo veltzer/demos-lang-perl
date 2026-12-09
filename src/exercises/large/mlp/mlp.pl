@@ -28,10 +28,10 @@ foreach my $file (@ARGV) {
 	foreach my $line (@lines)
 	{
 #		print "READ $line";
-		foreach my $rule (@rules) {		
+		foreach my $rule (@rules) {
 #			print "MATCHING $rule->[0] $rule->[1] $rule->[2]\n";
 			unless ($rule->[3])
-			{				
+			{
 				$rule->[3] = $line =~ $rule->[0];
 #				print "MATCHED P1 $rule->[3]";
 			}

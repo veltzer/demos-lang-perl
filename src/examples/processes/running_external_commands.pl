@@ -2,12 +2,15 @@
 
 use strict;
 use warnings;
+use Carp qw(croak);
 
 =pod
 
 =cut
 
-my $ls_output = `ls /etc | wc -l`;
+open(my $ph, "-|", "ls /etc | wc -l") || croak("unable to run ls: $!");
+my $ls_output = <$ph>;
+close($ph);
 chomp($ls_output);
 print "ls_output is $ls_output\n";
 

@@ -14,9 +14,8 @@ use warnings;
 
 my $url = shift || 'http://www.gnu.org';
 
-die "Invalid URL!\n" if ($url !~ m!^ (\w+) :// ((\w+\.)*\w+) (:(\d+))? (/.*)? $!x) ;
-
-my ($prot, $host, $port, $path) = ($1, $2, $5, $6);
+my ($prot, $host, undef, undef, $port, $path) = $url =~ m!^ (\w+) :// ((\w+\.)*\w+) (:(\d+))? (/.*)? $!x
+	or die "Invalid URL!\n";
 
 print "Protocol: $prot\n";
 print "Host: $host\n";

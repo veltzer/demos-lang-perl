@@ -6,17 +6,18 @@
 
 use strict;
 use warnings;
+use Carp qw(croak);
 
 my %phonebook;
 
 sub read_phonebook {
-	open(my $fh,"<","phonebook.txt") || die("problem with open [$!]");
+	open(my $fh,"<","phonebook.txt") || croak("problem with open [$!]");
 	while(<$fh>) {
 		chomp;
 		my($name,$phone)=split ',';
 		$phonebook{$name}=$phone;
 	}
-	return close($fh) || die("problem with close [$!]");
+	return close($fh) || croak("problem with close [$!]");
 }
 
 sub print_phonebook {

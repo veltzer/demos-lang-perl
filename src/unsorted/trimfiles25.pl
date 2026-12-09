@@ -8,6 +8,7 @@ This script trims all lines in files given to it to 5 characters
 
 use strict;
 use warnings;
+use Carp qw(croak);
 
 =pod
 
@@ -21,12 +22,12 @@ while($line=<>) {
 
 if(@ARGV>0) {
 	foreach my $file (@ARGV) {
-		open(my $fh, "<", $file) || die("huh!?!");
+		open(my $fh, "<", $file) || croak("huh!?!");
 		while(my $line=<$fh>) {
 			chomp($line);
 			print substr($line,0,5)."\n";
 		}
-		close($fh) || die("duh!?!");
+		close($fh) || croak("duh!?!");
 	}
 } else {
 	while(my $line=<>) {

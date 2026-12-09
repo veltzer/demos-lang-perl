@@ -11,7 +11,7 @@ use warnings;
 
 # Remove a specified subtree
 
-die("Usage: $0 <dirname>\n") unless (@ARGV > 0);
+die("Usage: $0 <dirname>\n") if (@ARGV == 0);
 
 my($depth) = 0;
 

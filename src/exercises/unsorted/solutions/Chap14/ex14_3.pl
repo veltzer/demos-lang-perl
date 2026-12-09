@@ -12,9 +12,9 @@ use warnings;
 # Process data file using hash references
 
 my(%table);
-while (my($record) = <>) {
-	chomp($record);
-	my($acct, $name, $ssn, $bal) = split(/,\s+/, $record);
+while (my($line) = <>) {
+	chomp($line);
+	my($acct, $name, $ssn, $bal) = split(/,\s+/, $line);
 	$table{$acct} = [$name, $ssn, $bal];
 }
 

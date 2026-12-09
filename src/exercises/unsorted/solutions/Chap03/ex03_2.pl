@@ -20,9 +20,7 @@ foreach my $name ("John:1", "Duncan:2", "Hector:3", "Rene:4", "Nobody:5") {
 	chop($name);
 
 	# Greet the person according to language code
-	if ($code == 1) {print("Hello, $name\n");}
-	elsif ($code == 2) {print("G'day, $name\n");}
-	elsif ($code == 3) {print("Buenos dias, $name\n");}
-	elsif ($code == 4) {print("Bonjour, $name\n");}
+	my(%greeting) = (1 => "Hello", 2 => "G'day", 3 => "Buenos dias", 4 => "Bonjour");
+	if (exists($greeting{$code + 0})) {print("$greeting{$code + 0}, $name\n");}
 	else {warn ("Illegal code for $name: $code\n")}
 }

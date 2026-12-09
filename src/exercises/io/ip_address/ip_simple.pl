@@ -6,10 +6,13 @@
 
 use strict;
 use warnings;
+use Carp qw(croak);
 
-my @lines=`ifconfig`;
+open(my $ph, "-|", "ifconfig") || croak("something went wrong with running ifconfig...");
+my @lines=<$ph>;
+close($ph);
 if($?!=0) {
-	die("something went wrong with running ifconfig...");
+	croak("something went wrong with running ifconfig...");
 }
 foreach my $line (@lines) {
 	my $pos=index($line, 'inet addr:');

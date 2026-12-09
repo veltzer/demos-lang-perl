@@ -10,23 +10,17 @@ use strict;
 use warnings;
 
 my($one,$two);
+my(%operation) = (
+	"+" => sub { return $_[0]+$_[1]; },
+	"-" => sub { return $_[0]-$_[1]; },
+	"*" => sub { return $_[0]*$_[1]; },
+	"/" => sub { return $_[0]/$_[1]; },
+);
 my($line);
 while($line=<>) {
 	chomp($line);
-	if($line eq "+") {
-		$one=$one+$two;
-		$two=undef;
-	}
-	elsif($line eq "-") {
-		$one=$one-$two;
-		$two=undef;
-	}
-	elsif($line eq "*") {
-		$one=$one*$two;
-		$two=undef;
-	}
-	elsif($line eq "/") {
-		$one=$one/$two;
+	if(exists($operation{$line})) {
+		$one=$operation{$line}->($one,$two);
 		$two=undef;
 	}
 	elsif(defined($one)) {

@@ -2,6 +2,7 @@
 
 use strict;
 use warnings;
+use Carp qw(croak);
 
 =pod
 
@@ -10,9 +11,9 @@ use warnings;
 use DBI;
 
 my($dbh)= DBI->connect('DBI:Oracle:payroll')
-	or die "Couldn't connect to database: " . DBI->errstr;
+	or croak "Couldn't connect to database: " . DBI->errstr;
 my($sth)= $dbh->prepare('SELECT * FROM people WHERE lastname = ?')
-	or die "Couldn't prepare statement: " . $dbh->errstr;
+	or croak "Couldn't prepare statement: " . $dbh->errstr;
 
 print "Enter name> ";
 while (my($lastname) = <>) {
@@ -20,7 +21,7 @@ while (my($lastname) = <>) {
 	my @data;
 	chomp $lastname;
 	$sth->execute($lastname) # Execute the query
-	or die "Couldn't execute statement: " . $sth->errstr;
+	or croak "Couldn't execute statement: " . $sth->errstr;
 
 	# Read the matching records and print them out
 	while (@data = $sth->fetchrow_array()) {

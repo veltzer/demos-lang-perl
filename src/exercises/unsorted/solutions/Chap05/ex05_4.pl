@@ -14,24 +14,21 @@ use warnings;
 print("RPN Calculator\n");
 
 my(@stack);
+my(%operation) = (
+	"*" => sub { return push(@stack, pop(@stack) * pop(@stack)); },
+	"/" => sub { return push(@stack, 1 / pop(@stack) * pop(@stack)); },
+	"+" => sub { return push(@stack, pop(@stack) + pop(@stack)); },
+	"-" => sub { return push(@stack, -(pop(@stack)) + pop(@stack)); },
+	"=" => sub { return print(pop(@stack), "\n"); },
+	"c" => sub { return pop(@stack); },
+);
 while (1) {
 	print("> ");
 	my($in) = <>;
 	chop($in);
-	if ($in eq "*") {
-		push(@stack, pop(@stack) * pop(@stack));
-	} elsif ($in eq "/") {
-		push(@stack, 1 / pop(@stack) * pop(@stack));
-	} elsif ($in eq "+") {
-		push(@stack, pop(@stack) + pop(@stack));
-	} elsif ($in eq "-") {
-		push(@stack, -(pop(@stack)) + pop(@stack));
-	} elsif ($in eq "=") {
-		print(pop(@stack), "\n");
-	} elsif ($in eq "c") {
-		pop(@stack);
-	} elsif ($in eq "x") {
-		last;
+	last if ($in eq "x");
+	if (exists($operation{$in})) {
+		$operation{$in}->();
 	} else {
 		push(@stack, $in);
 	}

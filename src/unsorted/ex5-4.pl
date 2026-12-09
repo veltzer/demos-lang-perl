@@ -8,16 +8,16 @@ use warnings;
 =cut
 
 my(@stack);
+my(%operation) = (
+	"+" => sub { return push(@stack, pop(@stack) + pop(@stack)); },
+	"*" => sub { return push(@stack, pop(@stack) * pop(@stack)); },
+	"=" => sub { return print(pop(@stack), "\n"); },
+	"c" => sub { return pop(@stack); },
+);
 while (my($line) = <>) {
 	chomp $line;
-	if ($line eq "+") {
-		push(@stack, pop(@stack) + pop(@stack));
-	} elsif ($line eq "*") {
-		push(@stack, pop(@stack) * pop(@stack));
-	} elsif ($line eq "=") {
-		print pop(@stack), "\n";
-	} elsif ($line eq "c") {
-		pop(@stack);
+	if (exists($operation{$line})) {
+		$operation{$line}->();
 	} else {
 		push(@stack, $line);
 	}

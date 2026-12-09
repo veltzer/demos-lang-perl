@@ -11,6 +11,7 @@ This example is without the diamond operator.
 
 use strict;
 use warnings;
+use Carp qw(croak);
 
 my($pattern)=$ARGV[0];
 my($debug)=0;
@@ -21,7 +22,7 @@ for(my($i)=1;$i<@ARGV;$i++) {
 	if($debug) {
 		print 'filename is [$filename]\n';
 	}
-	open(my $fh, "<", $filename) || die 'Cant open file [$filename]: $!';
+	open(my $fh, "<", $filename) || croak 'Cant open file [$filename]: $!';
 	while(my $line=<$fh>) {
 		if($line=~$pattern) {
 			if($print_filename) {
@@ -30,5 +31,5 @@ for(my($i)=1;$i<@ARGV;$i++) {
 			print $line;
 		}
 	}
-	close($fh) || die('unable to close file [$filename]: $!');
+	close($fh) || croak('unable to close file [$filename]: $!');
 }

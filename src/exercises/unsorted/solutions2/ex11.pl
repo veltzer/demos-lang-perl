@@ -2,12 +2,13 @@
 
 use strict;
 use warnings;
+use Carp qw(croak);
 
 =pod
 
 =cut
 
-open (my $fh, "<", "/etc/passwd") || die "error";
+open (my $fh, "<", "/etc/passwd") || croak "error";
 
 my(%p);
 while(<$fh>) {

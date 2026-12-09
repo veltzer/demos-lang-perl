@@ -7,9 +7,9 @@ use warnings;
 
 =cut
 
-my($min, $max, $avg) = calc(@ARGV);
+my($lowest, $highest, $avg) = calc(@ARGV);
 
-print "Min: $min, Max: $max, Avg: $avg\n";
+print "Min: $lowest, Max: $highest, Avg: $avg\n";
 sub calc
 {
 	my(@numbers) = @_;
@@ -22,5 +22,5 @@ sub calc
 		$min = $i if ($i < $min);
 		$max = $i if ($i > $max);
 	}
-	return ($min, $max, $sum / @numbers);	
+	return ($min, $max, $sum / @numbers);
 }

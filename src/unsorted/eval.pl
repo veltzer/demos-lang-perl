@@ -7,4 +7,7 @@ use warnings;
 
 =cut
 
-print eval()."\n" while(<>);
+while (<>) {
+	my $result = eval();
+	print $result."\n";
+}

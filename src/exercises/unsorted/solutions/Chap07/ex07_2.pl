@@ -8,6 +8,7 @@
 
 use strict;
 use warnings;
+use Carp qw(croak);
 
 # Print access permissions for a directory
 
@@ -15,7 +16,7 @@ push(@ARGV, ".") unless (@ARGV); # Current directory is default
 die("$ARGV[0] is not a directory\n") unless (-d $ARGV[0]);
 
 # Open a pipe for input
-open(my $fh, "-|", "ls -a $ARGV[0]");
+open(my $fh, "-|", "ls -a $ARGV[0]") || croak("unable to run ls on $ARGV[0]: $!");
 my(@files) = <$fh>;
 close($fh);
 

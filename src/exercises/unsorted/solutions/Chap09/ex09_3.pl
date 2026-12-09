@@ -18,7 +18,7 @@ BEGIN {
 }
 
 my($AUTOLOAD);
-AUTOLOAD {
+AUTOLOAD {  ## no critic (ClassHierarchies::ProhibitAutoloading) -- this exercise demonstrates AUTOLOAD
 	die("$AUTOLOAD doesn\'t exist!\n");
 }
 

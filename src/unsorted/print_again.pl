@@ -2,6 +2,7 @@
 
 use strict;
 use warnings;
+use Carp qw(croak);
 
 =pod
 
@@ -10,7 +11,7 @@ use warnings;
 my($counter)=0;
 while(1) {
 	print("reading the file for the [$counter] time...\n");
-	open(my $fh, '<', 'data.txt') || die("bummer!");
+	open(my $fh, '<', 'data.txt') || croak("bummer!");
 	while(my($line)=<$fh>) {
 		print $line;
 	}

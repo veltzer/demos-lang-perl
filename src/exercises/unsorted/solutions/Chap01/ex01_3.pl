@@ -11,8 +11,8 @@ use warnings;
 
 # Read address label information from a file
 
-my($last) = <>;
-chomp($last);
+my($last_name) = <>;
+chomp($last_name);
 
 my($first) = <>;
 chomp($first);
@@ -29,7 +29,7 @@ chomp($state);
 my($zip) = <>;
 chomp($zip);
 
-print("$first $last\n");
+print("$first $last_name\n");
 print("$addr\n");
 print("$city, $state $zip\n");
 

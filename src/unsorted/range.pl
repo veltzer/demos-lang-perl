@@ -9,12 +9,13 @@ to it on the command line
 
 use strict;
 use warnings;
+use Carp qw(croak);
 
 my($file,$off,$num)=@ARGV;
 
-open(my $fh, "<", $file) || die("huh!?!");
+open(my $fh, "<", $file) || croak("huh!?!");
 seek($fh,$off,0);
 my($s);
 read($fh,$s,$num,0);
-close($fh) || die("duh!?!");
+close($fh) || croak("duh!?!");
 print $s."\n";

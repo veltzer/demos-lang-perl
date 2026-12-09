@@ -8,9 +8,10 @@ This demos fork and wait
 
 use strict;
 use warnings;
+use Carp qw(croak);
 
 if($#ARGV!=0) {
-	die("usage: fork.pl [num_of_children]");
+	croak("usage: fork.pl [num_of_children]");
 }
 my($number_of_children)=$ARGV[0];
 
