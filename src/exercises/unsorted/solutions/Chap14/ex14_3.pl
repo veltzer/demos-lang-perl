@@ -14,7 +14,7 @@ use warnings;
 my(%table);
 while (my($line) = <>) {
 	chomp($line);
-	my($acct, $name, $ssn, $bal) = split(/,\s+/, $line);
+	my($acct, $name, $ssn, $bal) = split(/,\s+/x, $line);
 	$table{$acct} = [$name, $ssn, $bal];
 }
 

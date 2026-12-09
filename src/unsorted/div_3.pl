@@ -24,7 +24,7 @@ while($line=<>) {
 	#	}
 	#}
 	# option 3 - without array at all
-	while($line=~/(\d+)/g) {
+	while($line=~/(\d+)/gx) {
 		my($number)=$1;
 		if($number%3==0) {
 			print $number."\n";

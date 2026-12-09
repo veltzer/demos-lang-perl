@@ -12,7 +12,7 @@ use warnings;
 # Print out a file in upper or lower case
 
 # Take the option off the command line, so that <> reads only files
-my($option) = @ARGV && $ARGV[0] =~ /^-/ ? shift(@ARGV) : undef;
+my($option) = @ARGV && $ARGV[0] =~ /^-/x ? shift(@ARGV) : undef;
 
 # Get the input, from the files named or from standard input
 my(@file) = <>;

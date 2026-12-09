@@ -9,5 +9,5 @@ use warnings;
 
 my(@cntrs) = (0,0,0,0,0,0,0,0,0,0);
 while (<>) {
-	$cntrs[$_]++ foreach (/\d/g);
+	$cntrs[$_]++ foreach (/\d/gx);
 }

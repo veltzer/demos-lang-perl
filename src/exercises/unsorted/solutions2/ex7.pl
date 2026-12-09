@@ -8,6 +8,6 @@ use strict;
 use warnings;
 
 while (<>) { 
-	s/\d+/length($&)/ge;
+	s/\d+/length($&)/gex;
 	print; 
 }

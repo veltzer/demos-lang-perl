@@ -11,5 +11,5 @@ use warnings;
 
 my $pattern = shift;
 while(<>) {
-	print if (/$pattern/);
+	print if (/(?-x:$pattern)/x);
 }

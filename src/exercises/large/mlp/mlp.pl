@@ -14,7 +14,7 @@ open (my $fh, "<", $conf) || die "cannot open configuration file ($conf): $!\n";
 my(@rules);
 while (<$fh>)
 {
-	my($p1,$p2,$p3) = $_ =~ /^(\S+)\s+(\S+)\s+(\S+)$/;
+	my($p1,$p2,$p3) = $_ =~ /^(\S+)\s+(\S+)\s+(\S+)$/x;
 	push(@rules, [$p1, $p2, $p3, 0]);
 	print("\t$p1.$p2");
 }

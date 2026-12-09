@@ -99,7 +99,7 @@ sub do_search {
 	my $search=get_nm "search expression";
 	#print "search is [$search]\n";
 	while(my($name,$phone)=each(%phonebook)) {
-		if ($name=~/$search/) {
+		if ($name=~/(?-x:$search)/x) {
 			print "name is $name\n";
 			print "phone is $phone\n";
 		}

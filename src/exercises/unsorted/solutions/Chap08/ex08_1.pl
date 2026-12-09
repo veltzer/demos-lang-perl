@@ -15,7 +15,7 @@ use warnings;
 my($pattern) = shift(@ARGV);
 
 while (my($line) = <>) {
-	if ($line =~ /$pattern/) {
+	if ($line =~ /(?-x:$pattern)/x) {
 		print($line);
 	}
 }

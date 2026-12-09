@@ -14,7 +14,7 @@ close($ph);
 foreach my $line (@lines) {
 	my $pos=index($line, 'inet addr:');
 	if($pos!=-1) {
-		my @sp=split /\s+/,$line;
+		my @sp=split /\s+/x,$line;
 		#print join(',', @sp)."\n";
 		my $fip=$sp[2];
 		my $ip=substr($fip, 5);

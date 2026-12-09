@@ -9,5 +9,5 @@ use warnings;
 
 my($p) = shift @ARGV;
 while (<>) { 
-	print if (/$p/); 
+	print if (/(?-x:$p)/x); 
 }

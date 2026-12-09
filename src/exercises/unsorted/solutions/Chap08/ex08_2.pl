@@ -19,11 +19,11 @@ my($lineno)=0;
 my($flag)=0;
 while (my($line) = <>) {
 	$lineno++;
-	if ($line =~ /$word/g) {
+	if ($line =~ /(?-x:$word)/gx) {
 		print("line $lineno: ", pos($line) - length($word) + 1);
 		$flag = 1;
 	}
-	while ($line =~ /$word/g) {
+	while ($line =~ /(?-x:$word)/gx) {
 		print(" ", pos($line) - length($word) + 1);
 	}
 	print("\n") if ($flag);

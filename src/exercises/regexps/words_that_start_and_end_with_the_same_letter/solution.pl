@@ -8,5 +8,5 @@ use strict;
 use warnings;
 
 while (<>) {
-	print "$&\n" while (/\b(\w)\w*\1\b/g);
+	print "$&\n" while (/\b(\w)\w*\1\b/gx);
 }

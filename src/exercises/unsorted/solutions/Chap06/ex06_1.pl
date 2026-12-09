@@ -16,7 +16,7 @@ my(@input) = <>;
 chomp(@input);
 
 # Create the directory as a hash
-my(%phone) = split(/,/, join(",", @input));
+my(%phone) = split(/,/x, join(",", @input));
 
 foreach my $name (sort(keys(%phone))) {
 	print("$name\t$phone{$name}\n");

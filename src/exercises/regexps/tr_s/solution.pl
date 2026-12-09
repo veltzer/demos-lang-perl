@@ -10,6 +10,6 @@ use strict;
 use warnings;
 
 while (<>) {
-	s/(\s)\s+/$1/g;
+	s/(\s)\s+/$1/gx;
 	print;
 }
